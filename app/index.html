@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teórico B</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Teórico B</h1>
+  <nav><button id="nav-home" class="link">Inicio</button><button id="nav-settings" class="link">Ajustes</button></nav>
+</header>
+<main>
+  <section id="home" class="view">
+    <div class="today">
+      <div><b id="due-count">0</b><span>para repasar</span></div>
+      <div><b id="new-count">0</b><span>nuevas hoy</span></div>
+      <div><b id="learned-count">0</b><span>aprendidas</span></div>
+    </div>
+    <button id="start" class="primary big">Empezar sesión</button>
+    <p id="done-msg" class="center muted hidden">Hecho por hoy.</p>
+    <button id="more-new" class="link wide"></button>
+    <h2>Progreso</h2>
+    <div id="chart"></div>
+    <h2>Repasos de los próximos días</h2>
+    <div id="forecast"></div>
+  </section>
+
+  <section id="study" class="view hidden">
+    <div class="progress"><div id="bar"></div></div>
+    <div class="meta muted small"><span id="pos"></span><span id="tag"></span><span id="interval"></span></div>
+    <div class="card">
+      <img id="photo" alt="">
+      <p id="credit" class="muted credit"></p>
+      <p id="question"></p>
+      <div id="options"></div>
+      <button id="unsure" aria-pressed="false">No estoy seguro <kbd>N</kbd></button>
+      <div id="result" class="hidden">
+        <p id="verdict"></p>
+        <p id="explanation"></p>
+        <p id="source" class="muted small"></p>
+        <button id="next" class="primary big">Siguiente <kbd>Intro</kbd></button>
+      </div>
+    </div>
+    <button id="quit" class="link small">Guardar y salir</button>
+  </section>
+
+  <section id="settings" class="view hidden">
+    <h2>Ajustes</h2>
+    <label>Preguntas nuevas al día <input id="set-new" type="number" min="0" max="200"></label>
+    <label><input id="set-off" type="checkbox"> Preguntas oficiales de la DGT (<span id="n-off"></span>)</label>
+    <label><input id="set-extra" type="checkbox"> Preguntas no oficiales de dockiay (<span id="n-extra"></span>)</label>
+    <label><input id="set-mix" type="checkbox"> Mezclar las dos al introducir nuevas (si no, primero las oficiales)</label>
+    <h2>Cómo funciona el repaso</h2>
+    <ul class="small">
+      <li>Acierto: el intervalo se multiplica por 1,5 a 2,5; cuanto más rápido respondes, más.</li>
+      <li>Acierto marcando «No estoy seguro»: el intervalo no cambia.</li>
+      <li>Fallo: el intervalo se divide entre 4 (mínimo 1 día).</li>
+      <li>Los fallos y las dudas se repiten al final de la sesión, sin cambiar el calendario.</li>
+      <li>«Aprendida»: intervalo de 64 días o más. Sigue volviendo.</li>
+    </ul>
+    <h2>Copia del progreso</h2>
+    <p class="small muted">El progreso se guarda solo en este navegador.</p>
+    <button id="export">Exportar</button> <button id="import">Importar</button>
+    <input id="import-file" type="file" accept=".json" class="hidden">
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

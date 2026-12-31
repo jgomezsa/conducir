@@ -1,0 +1,954 @@
+[
+ {
+  "id": "q0d561cad04",
+  "q": "En una travesía sin limitación específica, ¿cuál es la velocidad máxima permitida para adelantar?",
+  "options": [
+   "70 km/h.",
+   "90 km/h.",
+   "50 km/h."
+  ],
+  "answer": 2,
+  "img": "img/add0eb7e74d2d3d1.webp",
+  "topic": 10,
+  "source": "Revista DGT Mayo-junio 2014",
+  "year": "2014",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Da 50 km/h como velocidad genérica en travesía. Desde el 11-5-2021 depende de la configuración: 20 km/h en plataforma única, 30 km/h con un carril por sentido, 50 km/h con dos o más. Además la pregunta se apoya en el margen para adelantar, suprimido en 2022."
+ },
+ {
+  "id": "q4d83d63fe2",
+  "q": "¿Debe señalizarse un vehículo inmovilizado por avería en el arcén?",
+  "options": [
+   "Sí, con la señal de emergencia del vehículo, los triángulos de preseñalización de peligro y, en su caso, con las luces de posición.",
+   "No, porque el vehículo no está en la calzada.",
+   "No, porque el lugar utilizado para inmovilizarlo, es el apropiado para ese tipo de situaciones."
+  ],
+  "answer": 0,
+  "img": "img/8ebed6ad4c6749e3.webp",
+  "topic": 7,
+  "source": "Revista DGT Diciembre 2014",
+  "year": "2014",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "La respuesta correcta exige colocar los triángulos de preseñalización. Desde el 1-1-2026 el único medio legal es la baliza V-16 conectada. La obligación de señalizar sigue existiendo; el método ya no."
+ },
+ {
+  "id": "q43860af96d",
+  "q": "Fuera de poblado, los peatones deberán circular siempre por su derecha cuando...",
+  "options": [
+   "La vía sea de sentido único, solamente.",
+   "Sean impedidos y se desplacen en una silla de ruedas.",
+   "La circulación sea nocturna."
+  ],
+  "answer": 1,
+  "img": "img/912f233da0d32462.webp",
+  "topic": 9,
+  "source": "Revista DGT Febrero-2016",
+  "year": "2016",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Based on the old art. 122. Search results quoting the RD 518/2026 text list who must walk on the right (people pushing a cycle, moped or VMP; led groups; pedestrians for whom the left is unsafe) and wheelchair users are not in that list. Secondary sources disagree; clearly doubtful until the consolidated text is checked."
+ },
+ {
+  "id": "q29cdac628f",
+  "q": "Circula con su turismo por una carretera en la que aparece esta señal de restricción con un panel de color amarillo que nos indica que no se permite circular a....",
+  "options": [
+   "Camiones de M.M.A menor de 3.500 kg ni conjuntos de vehículos.",
+   "Cualquier vehículo de más de 3.500 kg.",
+   "Camiones de M.M.A mayor de 3.500 kg ni vehículos articulados."
+  ],
+  "answer": 2,
+  "img": "img/4adcfc7f355cb538.webp",
+  "topic": 8,
+  "source": "Revista DGT Abril 2016",
+  "year": "2016",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "The DGT changed the snow levels in November 2026 (Instruction MOV 2026/30: yellow, orange, red, black). Per several secondary sources the old yellow is now orange: the ban on lorries over 3,500 kg and articulated vehicles and the 60 km/h limit for cars belong to orange. In the new yellow, heavy vehicles may drive but must keep right and not overtake, and the general limit is 100/80 km/h. The answer and the explanation (yellow = lorries banned, cars at 60) are out of date."
+ },
+ {
+  "id": "q0363c438ab",
+  "q": "La velocidad máxima genérica para una motocicleta en una carretera convencional con arcén pavimentado de más de 1,50 metros de ancho es de...",
+  "options": [
+   "90 kilómetros por hora.",
+   "80 kilómetros por hora.",
+   "100 kilómetros por hora."
+  ],
+  "answer": 2,
+  "img": "img/57e2a9d792479b50.webp",
+  "topic": 10,
+  "source": "Revista DGT Febrero 2017",
+  "year": "2017",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Official answer (100 km/h) is the old law. Since January 2019 the general limit on conventional roads is 90 km/h, whatever the hard shoulder width."
+ },
+ {
+  "id": "q903e19a033",
+  "q": "Este vehículo está inmovilizado por avería. Su conductor, ¿debe advertir de su presencia a los demás usuarios de la vía?",
+  "options": [
+   "No; solo están obligados los conductores de camiones y autobuses.",
+   "Fuera de poblado sí es obligatorio, siendo opcional en vías urbanas.",
+   "Sí, y se emplearán los triángulos de preseñalización de peligro."
+  ],
+  "answer": 2,
+  "img": "img/2dec157344766f6d.webp",
+  "topic": 7,
+  "source": "Revista DGT Mayo 2018",
+  "year": "2018",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "La respuesta correcta dice «se emplearán los triángulos de preseñalización». Sustituidos por la baliza V-16 conectada desde el 1-1-2026."
+ },
+ {
+  "id": "q5772c10e09",
+  "q": "Como norma general, en vías urbanas, ¿cual es la velocidad máxima permitida para motocicletas?",
+  "options": [
+   "50 km/h.",
+   "60 km/h.",
+   "45 km/h."
+  ],
+  "answer": 0,
+  "img": "img/d25c68728fea61c5.webp",
+  "topic": 10,
+  "source": "Revista DGT Julio 2018",
+  "year": "2018",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Da 50 km/h como velocidad genérica en vía urbana. Desde el 11-5-2021 son 20/30/50 km/h según los carriles por sentido."
+ },
+ {
+  "id": "qb658d88d84",
+  "q": "Para adelantar a este vehículo...",
+  "options": [
+   "es obligatorio esperar a un tramo en el que la calzada esté seca.",
+   "debe tenerse especial cuidado, pues las salpicaduras pueden impedir la visibilidad.",
+   "no deben tomarse precauciones especiales."
+  ],
+  "answer": 1,
+  "img": null,
+  "topic": 9,
+  "source": "Revista DGT Diciembre 2018",
+  "year": "2018",
+  "cross_checked": false,
+  "explanation": "En una calzada mojada, las ruedas de otros vehículos lanzan agua a tu parabrisas y puedes dejar de ver un momento. Prepara el limpiaparabrisas y deja más espacio.",
+  "reason": "Needs a photo that is missing."
+ },
+ {
+  "id": "qbd281c9692",
+  "q": "El conductor de la furgoneta, ¿puede hacer una parada en doble fila para descargar?",
+  "options": [
+   "No, está prohibido.",
+   "Sí, excepcionalmente y respetando las normas sobre paradas.",
+   "Solo si la parada tiene una duración igual o inferior a 1 minuto."
+  ],
+  "answer": 1,
+  "img": null,
+  "topic": 11,
+  "source": "Revista DGT Diciembre 2018",
+  "year": "2018",
+  "cross_checked": true,
+  "explanation": "Una parada es breve y el conductor no deja el vehículo; estacionar en doble fila está prohibido. Solo puede ser algo excepcional, sin crear peligro ni obstáculos, y la norma municipal puede prohibirlo.",
+  "reason": "Needs a photo that is missing."
+ },
+ {
+  "id": "qc5416f3527",
+  "q": "En determinadas circunstancias, un turismo, ¿puede superar para adelantar la velocidad máxima fijada para el tipo de vía por la que circule?",
+  "options": [
+   "No, en ningún caso.",
+   "Sí, en carreteras convencionales interurbanas.",
+   "Sí, en todo tipo de vías interurbanas."
+  ],
+  "answer": 1,
+  "img": "img/4ee646a4eb21964c.webp",
+  "topic": 11,
+  "source": "Revista DGT Abril 2019",
+  "year": "2019",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "The extra 20 km/h for overtaking on conventional roads was abolished in March 2022. The right answer today is 'No, en ningún caso'."
+ },
+ {
+  "id": "q0105a32ea4",
+  "q": "En un turismo, ¿es obligatorio llevar triángulos de preseñalización de peligro?",
+  "options": [
+   "No es obligatorio, pero es aconsejable llevar, al menos, un triángulo.",
+   "Sí, es obligatorio llevar dos triángulos homologados.",
+   "Solo es obligatorio cuando se circule por vías interurbanas."
+  ],
+  "answer": 1,
+  "img": "img/bbce564a8004e1cb.webp",
+  "topic": 2,
+  "source": "Revista DGT Diciembre 2019",
+  "year": "2019",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Dice que es obligatorio llevar dos triángulos homologados. Desde el 1-1-2026 lo obligatorio es la baliza V-16 conectada."
+ },
+ {
+  "id": "q343da109cf",
+  "q": "Debido a una emergencia, un turismo queda inmovilizado en la calzada; su conductor ¿debe colocar los triángulos de preseñalización de peligro, como norma general?",
+  "options": [
+   "No, excepto si la inmovilización se produce en una vía fFuera de poblado.",
+   "Solo debe encender la luz de emergencia y, si procede, las luces de posición.",
+   "Sí, aunque haya encendido la luz de emergencia, la de posición o ambas."
+  ],
+  "answer": 2,
+  "img": "img/73a68cf6c76d3d59.webp",
+  "topic": 7,
+  "source": "Revista DGT Junio 2020",
+  "year": "2020",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "La respuesta correcta exige colocar los triángulos. Sustituidos por la V-16 conectada desde el 1-1-2026."
+ },
+ {
+  "id": "q528f52aca1",
+  "q": "Una vez finalizado el estado de alarma por el COVID-19 y restablecida la nueva normalidad, los ocupantes de un vehículo particular que esté circulando por vías públicas, ¿están obligados al uso de mascarillas?",
+  "options": [
+   "No, cuando el único ocupante del vehículo sea el conductor.",
+   "Sí, aunque todos sus ocupantes convivan en el mismo domicilio.",
+   "Sí, cuando un tercio de los ocupantes del vehículo sea mayor de 70 años."
+  ],
+  "answer": 0,
+  "img": "img/ff5d392d9953160e.webp",
+  "topic": 2,
+  "source": "Revista DGT Test revista número 254",
+  "year": null,
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Temporary COVID-19 mask rule, no longer in force. The official answer implies a duty with passengers that does not exist today."
+ },
+ {
+  "id": "qaa2d94342a",
+  "q": "A los peatones que utilicen monopatines o patines en ningún caso les está permitido...",
+  "options": [
+   "ser arrastrados por otros vehículos.",
+   "circular por el arcén de una travesía.",
+   "circular a paso de persona por las aceras."
+  ],
+  "answer": 0,
+  "img": "img/c51e2e53487b5a63.webp",
+  "topic": 12,
+  "source": "Revista DGT Test revista número 254",
+  "year": null,
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "RD 518/2026 (in force 1 Oct 2026) reportedly replaced the old art. 121 skates rule: skates and skateboards are now left to municipal rules. The express towing ban behind the answer was not found in the new text, and the walking-pace-on-pavements option is no longer a general right."
+ },
+ {
+  "id": "q68d0265934",
+  "q": "¿Están obligados los conductores de motocicletas a llevar un chaleco reflectante de alta visibilidad?",
+  "options": [
+   "Sí.",
+   "Solo cuando circulen por vías interurbanas.",
+   "No."
+  ],
+  "answer": 2,
+  "img": "img/f99c7dccb3fecd34.webp",
+  "topic": 9,
+  "source": "Revista DGT Test revista número 254",
+  "year": null,
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Official answer 'No' is superseded. Since 1 Oct 2026 (RD 518/2026) motorcycles must carry a high-visibility vest, riders must put it on when they leave the vehicle and occupy the carriageway or hard shoulder of an interurban road, and professional riders must wear it while riding on all roads."
+ },
+ {
+  "id": "q063a7dfb12",
+  "q": "¿Puede perder puntos de su saldo si pone en peligro a un grupo de ciclistas durante un adelantamiento?",
+  "options": [
+   "Sí, es una infracción que supone la pérdida de 4 puntos.",
+   "No; es una infracción que no supone la pérdida de puntos.",
+   "No, porque es un delito contra la seguridad vial no una infracción administrativa."
+  ],
+  "answer": 0,
+  "img": "img/46c6319f3ceea65d.webp",
+  "topic": 18,
+  "source": "Revista DGT Marzo 2021",
+  "year": "2021",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Since March 2022 (Ley 18/2021) endangering cyclists when overtaking costs 6 points, not 4. No option is right."
+ },
+ {
+  "id": "q212282714b",
+  "q": "En una carretera convencional que transcurre fFuera de poblado, ¿cuál es la velocidad máxima que le está permitido alcanzar a un turismo para adelantar?",
+  "options": [
+   "120 km/h",
+   "110 km/h.",
+   "90 km/h."
+  ],
+  "answer": 1,
+  "img": "img/0e8476beb62d7f98.webp",
+  "topic": 10,
+  "source": "Revista DGT Octubre 2021",
+  "year": "2021",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "The extra 20 km/h for overtaking was abolished in March 2022. The right answer today is 90 km/h, not 110 km/h."
+ },
+ {
+  "id": "qbf45f3dd69",
+  "q": "El conductor de un vehículo de distribución de mercancías ¿cuándo podrá circular por vía urbana sin utilizar el cinturón de seguridad?",
+  "options": [
+   "En trayectos cortos, cuando realice sucesivas operaciones de carga y descarga.",
+   "En todo momento; en poblado no tiene obligación de utilizar el cinturón de seguridad.",
+   "En ningún caso; siempre debe utilizar el cinturón de seguridad."
+  ],
+  "answer": 0,
+  "img": "img/e869e77b7b1dd77c.webp",
+  "topic": 5,
+  "source": "Revista DGT Marzo 2023",
+  "year": "2023",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Official answer is superseded. RD 518/2026 (in force 1 Oct 2026) removed the urban seat-belt exemption for goods delivery drivers, so 'En ningún caso; siempre debe utilizar el cinturón' is now the better option."
+ },
+ {
+  "id": "q17808556f6",
+  "q": "Una persona mayor de edad, ¿puede transportar a un pasajero en una bicicleta que, por construcción, no pueda ser ocupada por más de una persona?",
+  "options": [
+   "Sólo si el conductor pedalea levantado y el pasajero va sentado en el sillín.",
+   "Sí, a un menor de hasta siete años en un asiento adicional homologado.",
+   "No, está prohibido."
+  ],
+  "answer": 1,
+  "img": "img/80e8b5c801a9adc8.webp",
+  "topic": 13,
+  "source": "Revista DGT Junio 2024",
+  "year": "2024",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Official answer uses an age limit (up to 7 years). Since 1 Oct 2026 (RD 518/2026) secondary sources, including cycling associations, report a weight limit instead: up to 22 kg, child able to sit unaided, approved additional seat. The why_es itself already contradicts the answer."
+ },
+ {
+  "id": "q5a02eb6e20",
+  "q": "Circula con su turismo por esta vía interurbana con un carril para cada sentido; si no pretende adelantar al camión, ¿qué distancia de seguridad debe dejar?",
+  "options": [
+   "150 metros.",
+   "La que permita al vehículo que circule detrás, adelantarme con seguridad.",
+   "50 metros."
+  ],
+  "answer": 1,
+  "img": null,
+  "topic": 11,
+  "source": "Suplemento DGT nº240 · pregunta 22 (Reglamentación)",
+  "year": "2017",
+  "cross_checked": true,
+  "explanation": "Si no vas a adelantar, deja un hueco suficiente delante. Así, quien te adelante puede volver a la derecha con seguridad. Para un turismo no hay una cifra fija en metros.",
+  "reason": "Needs a photo that is missing."
+ },
+ {
+  "id": "q3b30afefb2",
+  "q": "Al adelantar a este vehículo de dos ruedas, ¿qué separación lateral de seguridad es obligatorio dejar?",
+  "options": [
+   "Aquella que le permita realizar el adelantamiento sin ocupar nunca el carril contiguo de la calzada.",
+   "Una separación inferior a 1,5 metros, como mínimo, en todo caso.",
+   "Al menos 1,5 metros."
+  ],
+  "answer": 2,
+  "img": "img/n240-50.webp",
+  "topic": 11,
+  "source": "Suplemento DGT nº240 · pregunta 50 (Novedades)",
+  "year": "2017",
+  "cross_checked": false,
+  "explanation": null,
+  "reason": "Photo shows a scooter that looks like a motorcycle. Secondary sources report that art. 85.4 RGC as rewritten by RD 518/2026 (1 Oct 2026) drops 'vehículos de dos ruedas' and does not list motorcycles, so a fixed compulsory 1.5 m is doubtful for them (only 'separación suficiente'). Official text not checked."
+ },
+ {
+  "id": "qe4328bc653",
+  "q": "Una motocicleta de 5 años de antiguedad, ¿con qué periodicidad debe pasar la ITV?",
+  "options": [
+   "Cada dos años.",
+   "Cada año.",
+   "Cada 4 años."
+  ],
+  "answer": 0,
+  "img": "img/65f5ef5dcc376dac.webp",
+  "topic": 2,
+  "source": "Revista DGT Noviembre-2015",
+  "year": "2015",
+  "cross_checked": false,
+  "explanation": "Una moto nueva no pasa la ITV hasta los 4 años. Después, la pasa cada dos años. Con 5 años, ya está en ese periodo.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q88841d0180",
+  "q": "Al elegir un casco para conducir una motocicleta, ¿qué debe tener en cuenta?",
+  "options": [
+   "Que se pueda sujetar sin tener que llevarlo abrochado.",
+   "Que tenga buena ventilación para que no se empañe.",
+   "Que proteja convenientemente de los ruidos."
+  ],
+  "answer": 1,
+  "img": "img/bd48cb2d7cdead2e.webp",
+  "topic": 2,
+  "source": "Revista DGT Diciembre 2015",
+  "year": "2015",
+  "cross_checked": false,
+  "explanation": "Si la visera se empaña, no ves bien la carretera. El aire que entra en el casco lo evita. Además, el casco siempre debe ir abrochado: si no, puede salirse en una caída.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qfa3dfda8e3",
+  "q": "Si conduce una motocicleta y la calzada está mojada, ¿es necesario incrementar la presión de inflado de los neumáticos por encima de la recomendada por el fabricante?",
+  "options": [
+   "No, ya que una mayor presión de inflado no contribuye a aumentar la seguridad de circulación.",
+   "Sí, porque aumenta la adherencia de los neumáticos y mejorará la seguridad de circulación.",
+   "Sí, ya que aumenta la seguridad de circulación y así se evitan los derrapes."
+  ],
+  "answer": 0,
+  "img": "img/c62622bff60374e5.webp",
+  "topic": 5,
+  "source": "Revista DGT Febrero-2016",
+  "year": "2016",
+  "cross_checked": false,
+  "explanation": "Con demasiada presión, el neumático toca menos el suelo y tiene menos adherencia. En mojado también debe usar la presión que recomienda el fabricante.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q21bea435fe",
+  "q": "¿Es aconsejable que los conductores de motocicletas lleven guantes?",
+  "options": [
+   "No.",
+   "Sí.",
+   "Sólo en vía urbana."
+  ],
+  "answer": 1,
+  "img": "img/142dda452976c3c4.webp",
+  "topic": 17,
+  "source": "Revista DGT Julio 2016",
+  "year": "2016",
+  "cross_checked": false,
+  "explanation": "En una caída, lo normal es poner las manos en el suelo: los guantes las protegen, también del frío. Desde octubre de 2026 son obligatorios en vías interurbanas.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q187a5dbbf1",
+  "q": "¿Cuántas placas de matrícula llevan las motocicletas?",
+  "options": [
+   "Una sola placa en la parte posterior, en posición vertical.",
+   "Dos, una en la parte delantera y otra en la parte posterior.",
+   "Una sola placa en la parte delantera."
+  ],
+  "answer": 0,
+  "img": "img/9c709d3713193547.webp",
+  "topic": 13,
+  "source": "Revista DGT Octubre 2016",
+  "year": "2016",
+  "cross_checked": false,
+  "explanation": "Las motos solo llevan matrícula detrás y debe leerse bien. Son los turismos los que llevan dos placas: una delante y otra detrás.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q1b9cd2d1df",
+  "q": "Un traje adecuado para conducir una motocicleta, debe...",
+  "options": [
+   "Estar muy ajustado al cuerpo para mejorar la estética.",
+   "Tener colores oscuros.",
+   "Ser resistente a los golpes y a la abrasión en caso de caída."
+  ],
+  "answer": 2,
+  "img": "img/2464aae65bc68959.webp",
+  "topic": 6,
+  "source": "Revista DGT Diciembre 2016",
+  "year": "2016",
+  "cross_checked": false,
+  "explanation": "En moto no hay carrocería: el traje protege la piel y el cuerpo si caes. Los colores oscuros no convienen, porque los demás te ven peor.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q3c07e8ac18",
+  "q": "¿Cómo debe sentarse el pasajero de una motocicleta?",
+  "options": [
+   "De cualquier forma, siempre que vaya cómodo.",
+   "A horcajadas y con los pies apoyados en los reposapiés laterales.",
+   "A horcajadas entre la persona que conduce y el manillar de dirección."
+  ],
+  "answer": 1,
+  "img": "img/afc253bc80b61adc.webp",
+  "topic": 7,
+  "source": "Revista DGT Enero 2018",
+  "year": "2018",
+  "cross_checked": false,
+  "explanation": "Con una pierna a cada lado y los pies en los reposapiés, el pasajero va estable. Nunca puede ir entre el conductor y el manillar, porque impide controlar la moto.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q574c4ef993",
+  "q": "Como norma general, una motocicleta, ¿puede circular por el arcén?",
+  "options": [
+   "No, debe circular por la calzada.",
+   "Sí, pero no puede hacerlo en paralelo con otros vehículos.",
+   "Sí, pero solo si su cilindrada es igual o inferior a 125 c.c."
+  ],
+  "answer": 0,
+  "img": "img/bca1cbce027ddf35.webp",
+  "topic": 9,
+  "source": "Revista DGT Enero 2018",
+  "year": "2018",
+  "cross_checked": false,
+  "explanation": "La moto usa la calzada como los coches, sin importar su cilindrada. Desde octubre de 2026 hay una excepción: atascos, en tramos señalizados y despacio.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q3d2ba06198",
+  "q": "Una motocicleta, ¿puede utilizar normalmente un carril VAO?",
+  "options": [
+   "Sí.",
+   "No, solo pueden utilizarlo turismos.",
+   "Sí, pero siempre que en dicho carril no exista tráfico."
+  ],
+  "answer": 0,
+  "img": "img/731d928ae3c7705b.webp",
+  "topic": 9,
+  "source": "Revista DGT Mayo 2018",
+  "year": "2018",
+  "cross_checked": false,
+  "explanation": "Las motos pueden usar el carril VAO aunque viaje solo el conductor. Ocupan poco espacio y no necesitan un número mínimo de ocupantes.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qdd6d3d2c6a",
+  "q": "¿Cuál es la edad mínima para viajar como acompañante en una motocicleta conducida por alguien distinto a los padres o al tutor del menor, o por una persona mayor de edad autorizada?",
+  "options": [
+   "7 años.",
+   "12 años.",
+   "14 años."
+  ],
+  "answer": 1,
+  "img": "img/b76a34f723e64534.webp",
+  "topic": 2,
+  "source": "Revista DGT Mayo 2018",
+  "year": "2018",
+  "cross_checked": true,
+  "explanation": "La regla general es 12 años. Solo pueden viajar desde los 7 años si conduce su padre, su madre, su tutor o un adulto autorizado por ellos.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q831f9fe970",
+  "q": "El uso adecuado del casco implica que la correa de sujeción...",
+  "options": [
+   "no debe abrocharse.",
+   "debe llevarse correctamente abrochada, para que el casco cumpla eficazmente su función.",
+   "puede llevarse desabrochada en vía urbana."
+  ],
+  "answer": 1,
+  "img": "img/fe1617fb3d116c12.webp",
+  "topic": 15,
+  "source": "Revista DGT Mayo 2018",
+  "year": "2018",
+  "cross_checked": true,
+  "explanation": "En una caída, un casco sin abrochar puede salirse de la cabeza y no protege. Debes abrocharlo siempre, también en trayectos cortos por ciudad.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qb6733fc2e4",
+  "q": "Las malas condiciones meteorológicas, como lluvia, viento o hielo, ¿aumentan la probabilidad de sufrir un accidente con una motocicleta?",
+  "options": [
+   "No; el mal tiempo no influye en la conducción de motocicletas.",
+   "Sí; es más probable que el motorista se caiga si hace movimientos bruscos.",
+   "Sí, pero solo si el conductor no lleva el equipamiento adecuado."
+  ],
+  "answer": 1,
+  "img": "img/e73a533308837f52.webp",
+  "topic": 17,
+  "source": "Revista DGT Julio 2018",
+  "year": "2018",
+  "cross_checked": false,
+  "explanation": "Una moto se mantiene con solo dos ruedas. Si el suelo resbala o hay viento, un movimiento brusco puede hacerte caer, incluso con buen equipamiento.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q7d3770acdc",
+  "q": "Circular en motocicleta bajo una lluvia intensa obliga a...",
+  "options": [
+   "circular lo más cerca posible del vehículo que va por delante.",
+   "moderar la velocidad, e incluso detenerse si fuera preciso.",
+   "encender la luz de largo alcance, incluso dentro de poblado."
+  ],
+  "answer": 1,
+  "img": "img/c51749f8df5e9e99.webp",
+  "topic": 7,
+  "source": "Revista DGT Diciembre 2020",
+  "year": "2020",
+  "cross_checked": false,
+  "explanation": "Con lluvia intensa hay menos adherencia y menos visibilidad, y frenar necesita más metros. Acercarse al vehículo de delante aumenta el peligro.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qe890bfd08f",
+  "q": "El estilo de conducción de una motocicleta, ¿puede influir en el consumo de combustible?",
+  "options": [
+   "No, solo depende de la cilindrada de la motocicleta.",
+   "No, si se adopta una postura aerodinámica.",
+   "Sí."
+  ],
+  "answer": 2,
+  "img": "img/59080ae59be7c278.webp",
+  "topic": 17,
+  "source": "Revista DGT Diciembre 2020",
+  "year": "2020",
+  "cross_checked": false,
+  "explanation": "Acelerar y frenar fuerte o ir muy rápido gasta más, con cualquier cilindrada. Una conducción suave, con marchas largas, ahorra combustible.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q191057d65d",
+  "q": "Durante el día, las motocicletas están obligadas a llevar encendida la luz de cruce...",
+  "options": [
+   "cuando circulen por cualquier tipo de vía.",
+   "cuando circulen por vías interurbanas, solamente.",
+   "cuando las condiciones climatológicas sean adversas, solamente."
+  ],
+  "answer": 0,
+  "img": "img/56e39805907e3728.webp",
+  "topic": 12,
+  "source": "Revista DGT Marzo 2021",
+  "year": "2021",
+  "cross_checked": false,
+  "explanation": "Las motos son pequeñas y difíciles de ver. Llevar la luz encendida también de día ayuda a los demás a verlas, en ciudad y en carretera.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qe787c5ab37",
+  "q": "En una motocicleta con mandos independientes para cada uno de los frenos, ¿dónde se acciona generalmente el freno delantero?",
+  "options": [
+   "En el manillar, con la mano derecha.",
+   "En el manillar, con la mano izquierda.",
+   "En un pedal, con el pie izquierdo."
+  ],
+  "answer": 0,
+  "img": "img/a949a2884cd9bb9a.webp",
+  "topic": 6,
+  "source": "Revista DGT Marzo 2021",
+  "year": "2021",
+  "cross_checked": false,
+  "explanation": "En la mayoría de las motos, la mano derecha acciona el freno delantero y el pie derecho el trasero. La mano izquierda suele usar el embrague.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qe5f4bac525",
+  "q": "Con lluvia intensa, una motocicleta, ¿puede sufrir “aquaplaning”?",
+  "options": [
+   "No; solo los turismos pueden sufrir “aquaplaning”.",
+   "Solo si la motocicleta lleva sidecar",
+   "Sí, especialmente si circula a velocidad elevada."
+  ],
+  "answer": 2,
+  "img": "img/d79249aa824219ec.webp",
+  "topic": 14,
+  "source": "Revista DGT Junio 2021",
+  "year": "2021",
+  "cross_checked": false,
+  "explanation": "El aquaplaning ocurre cuando el neumático flota sobre el agua y pierde contacto con el suelo. Puede pasar en cualquier vehículo, y más si va rápido.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q737c11c86e",
+  "q": "Si el pasajero de una motocicleta no utiliza el casco de protección, la responsabilidad es del...",
+  "options": [
+   "conductor.",
+   "pasajero.",
+   "titular del vehículo."
+  ],
+  "answer": 0,
+  "img": "img/56fe19693236b9e9.webp",
+  "topic": 2,
+  "source": "Revista DGT Diciembre 2021",
+  "year": "2021",
+  "cross_checked": true,
+  "explanation": "El conductor de la moto debe asegurarse de que su pasajero lleva casco. Por eso la ley lo hace responsable a él, no al pasajero ni al titular.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q934a4a17f9",
+  "q": "En una autovía, el límite de velocidad para una motocicleta es de...",
+  "options": [
+   "120 km/h, pudiéndose superar en 20 km/h para adelantar.",
+   "120 km/h.",
+   "100 km/h."
+  ],
+  "answer": 1,
+  "img": "img/20620ca4fd5b8675.webp",
+  "topic": 10,
+  "source": "Revista DGT Junio 2022",
+  "year": "2022",
+  "cross_checked": true,
+  "explanation": "En autovía las motocicletas tienen el mismo límite que los turismos. Ya no existe el permiso de superar el límite en 20 km/h para adelantar.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qe27e472e6b",
+  "q": "Si conduce una motocicleta por una autovía con tres o más carriles, ¿le está permitido circular por el carril situado más a la izquierda?",
+  "options": [
+   "Sí, cuando las circunstancias del tráfico o la vía lo aconsejen.",
+   "Solo cuando la circulación se encuentre saturada.",
+   "No, solo puede utilizar los carriles derecho y central."
+  ],
+  "answer": 0,
+  "img": "img/5b6247e05efa76fd.webp",
+  "topic": 9,
+  "source": "Revista DGT Octubre 2022",
+  "year": "2022",
+  "cross_checked": true,
+  "explanation": "La norma es ir por la derecha, pero puede usar otros carriles si el tráfico o la vía lo aconsejan, sin molestar a quien viene detrás. Las motocicletas no tienen prohibido el izquierdo.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q444ee60a38",
+  "q": "Si conduce una motocicleta, ¿es aconsejable utilizar guantes?",
+  "options": [
+   "Sí; su uso es obligatorio en todo tipo de vías.",
+   "Sí, incluso en verano, para proteger las manos en caso de caída.",
+   "No, porque pueden dificultar la conducción."
+  ],
+  "answer": 1,
+  "img": "img/057f9097295dea6d.webp",
+  "topic": 17,
+  "source": "Revista DGT Octubre 2022",
+  "year": "2022",
+  "cross_checked": false,
+  "explanation": "En una caída, las manos suelen tocar el suelo primero. Desde octubre de 2026 los guantes son obligatorios en vías interurbanas, pero no en todas las vías.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q2f394e5f8d",
+  "q": "¿Está permitido que las motocicletas circulen por un carril reservado para vehículos con alta ocupación (VAO)?",
+  "options": [
+   "No.",
+   "Solo si lleva algún ocupante, además del conductor.",
+   "Sí."
+  ],
+  "answer": 2,
+  "img": "img/4c86cb6b11db380d.webp",
+  "topic": 9,
+  "source": "Revista DGT Marzo 2023",
+  "year": "2023",
+  "cross_checked": true,
+  "explanation": "Las motos pueden usar el carril VAO aunque solo vaya el conductor. El número mínimo de ocupantes se exige a los coches, no a las motos.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qb33c2cd28a",
+  "q": "El color del casco de protección de un motorista, ¿puede influir en su seguridad?",
+  "options": [
+   "No.",
+   "Sí; los de colores claros o brillantes hacen más visible al motorista.",
+   "Sí; los de colores oscuros absorben mejor los impactos."
+  ],
+  "answer": 1,
+  "img": "img/aa1a2ab39f378039.webp",
+  "topic": 5,
+  "source": "Revista DGT Diciembre 2023",
+  "year": "2023",
+  "cross_checked": true,
+  "explanation": "Una moto es pequeña y se ve peor que un coche. Un casco claro o brillante ayuda a los demás a verla antes. El color no cambia cómo absorbe los golpes.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q2ee6d7045e",
+  "q": "¿Puede trasportar una carga indivisible que por sus dimensiones sobresalga lateralmente de la proyección en planta de una motocicleta?",
+  "options": [
+   "Sí, ya que, aunque sobresalga más de 1 metro no compromete su estabilidad.",
+   "No, ya que dicha carga solamente puede sobresalir por la parte anterior y posterior.",
+   "Sí, siempre que no sobresalga más de 0,50 metros por cada lado de su eje longitudinal."
+  ],
+  "answer": 2,
+  "img": "img/af0e93b0016e9f2f.webp",
+  "topic": 13,
+  "source": "Revista DGT Diciembre 2023",
+  "year": "2023",
+  "cross_checked": true,
+  "explanation": "Una moto es estrecha, por eso la ley permite que la carga salga por los lados, hasta 0,50 m a cada lado de su eje. Más anchura afecta al equilibrio y a los demás.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q4798ce8f39",
+  "q": "Si conduce una motocicleta y hay niebla ligera, ¿qué alumbrado debe utilizar, además del de posición?",
+  "options": [
+   "La luz antiniebla delantera, si la lleva, o la luz de corto o largo alcance.",
+   "La luz antiniebla delantera y trasera, si las lleva, y la luz de corto alcance.",
+   "La luz antiniebla trasera, si la lleva, y la luz de largo alcance."
+  ],
+  "answer": 0,
+  "img": "img/e6dd4f0977236b37.webp",
+  "topic": 7,
+  "source": "Revista DGT Diciembre 2023",
+  "year": "2023",
+  "cross_checked": true,
+  "explanation": "Con niebla ligera vale cualquiera de esas luces delanteras. La antiniebla trasera es solo para niebla espesa: con niebla ligera deslumbra a los que van detrás.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q64d8f6819a",
+  "q": "Para los conductores y pasajeros de motocicletas, ¿tiene importancia el vestuario a utilizar?",
+  "options": [
+   "No, es indiferente siempre que lleven el casco.",
+   "No, porque no aporta nada a la seguridad.",
+   "Sí, es fundamental porque el cuerpo está directamente expuesto a las inclemencias del tiempo."
+  ],
+  "answer": 2,
+  "img": "img/1191c5a51d4f463d.webp",
+  "topic": 5,
+  "source": "Revista DGT Junio 2024",
+  "year": "2024",
+  "cross_checked": true,
+  "explanation": "La moto no tiene carrocería que proteja del frío, la lluvia o el viento. La ropa adecuada también reduce las heridas en una caída; el casco solo protege la cabeza.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q21592956cc",
+  "q": "¿Qué debe hacer si empieza a llover con intensidad mientras conduce una motocicleta?",
+  "options": [
+   "Moderar la velocidad, e incluso detenerse si fuera necesario.",
+   "Circular pegado a los vehículos pesados para protegerse de la lluvia.",
+   "Aumentar la velocidad para llegar antes al destino."
+  ],
+  "answer": 0,
+  "img": "img/eaffe68f8f6c6ab5.webp",
+  "topic": 6,
+  "source": "Revista DGT Diciembre 2024",
+  "year": "2024",
+  "cross_checked": true,
+  "explanation": "Con lluvia hay menos adherencia y menos visibilidad, y la moto pierde estabilidad. Cerca de un vehículo pesado recibes más agua y ves peor.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qef55cd324b",
+  "q": "Si lleva a un pasajero en una motocicleta, al frenar...",
+  "options": [
+   "es más difícil que se bloquee la rueda trasera.",
+   "el peso se desplaza hacia la parte trasera de la motocicleta.",
+   "es conveniente no soltar el acelerador y accionar sólo el freno trasero."
+  ],
+  "answer": 0,
+  "img": "img/5a7ef22500761de4.webp",
+  "topic": 7,
+  "source": "Revista DGT Diciembre 2024",
+  "year": "2024",
+  "cross_checked": true,
+  "explanation": "El pasajero pone más peso sobre la rueda trasera, que se agarra mejor y se bloquea con menos facilidad. Al frenar, el peso va hacia delante, no hacia atrás.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q1246ff88a4",
+  "q": "¿Qué condiciones deben tener los neumáticos de una motocicleta?",
+  "options": [
+   "Las dos ruedas tienen que ser del mismo tamaño y características.",
+   "Las ranuras de la banda de rodadura deben tener una profundidad mínima de 1,6 milímetros.",
+   "No deben presentar ampollas, deformaciones anormales o roturas."
+  ],
+  "answer": 2,
+  "img": "img/3424d15ed37b24a4.webp",
+  "topic": 10,
+  "source": "Revista DGT Octubre 2025",
+  "year": "2025",
+  "cross_checked": true,
+  "explanation": "Un neumático con daños puede reventar y hacerte caer. Las dos ruedas pueden tener medidas diferentes, y el mínimo de 1,6 mm es la norma para turismos.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qcb02bdf639",
+  "q": "En la ficha de inspección técnica de esta motocicleta figura que tiene estructura de autoprotección y cinturón de seguridad. ¿Puede conducirla sin utilizar el casco de protección?",
+  "options": [
+   "Sólo cuando circule por vías urbanas.",
+   "Sí.",
+   "No."
+  ],
+  "answer": 1,
+  "img": "img/8445dd3f5295adea.webp",
+  "topic": 2,
+  "source": "Revista DGT Diciembre 2025",
+  "year": "2025",
+  "cross_checked": true,
+  "explanation": "Hay una excepción: si la ficha técnica indica estructura de autoprotección y cinturón, el casco no es obligatorio. Pero debes usar el cinturón en todas las vías, no solo en las urbanas.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q0f5a5ad017",
+  "q": "El conductor de una motocicleta, ¿tiene permitido realizar una parada en un carril reservado para autobuses?",
+  "options": [
+   "Sí, mientras no obstaculice la circulación de autobuses.",
+   "No, está prohibido.",
+   "Está permitido parar, pero no estacionar."
+  ],
+  "answer": 1,
+  "img": "img/0a2ac57e6e7245ed.webp",
+  "topic": 11,
+  "source": "Revista DGT Marzo de 2026",
+  "year": "2026",
+  "cross_checked": true,
+  "explanation": "En un carril reservado para autobuses no se puede parar ni estacionar. Vale para todos, también para las motos, y aunque no venga ningún autobús.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q83d83aa779",
+  "q": "¿Qué puede verse afectado si cambia el carenado de una motocicleta?",
+  "options": [
+   "La estética, exclusivamente.",
+   "La aerodinámica y el consumo.",
+   "La visibilidad del vehículo."
+  ],
+  "answer": 1,
+  "img": "img/508acaa7b1f455c5.webp",
+  "topic": 9,
+  "source": "Revista DGT Marzo de 2026",
+  "year": "2026",
+  "cross_checked": true,
+  "explanation": "El carenado guía el aire alrededor de la moto. Si cambia su forma, cambia la resistencia al aire, y el motor gasta más o menos. No es solo estética.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q14dd068195",
+  "q": "El conductor de la motocicleta está realizando un adelantamiento fFuera de poblado; ¿qué separación lateral debe dejar con el vehículo adelantado?",
+  "options": [
+   "Superior a 1,50 metros.",
+   "Superior a 1,20 metros e inferior a 1,50 metros.",
+   "La proporcional a la anchura de la vía."
+  ],
+  "answer": 0,
+  "img": "img/b15e72a6350926f2.webp",
+  "topic": 10,
+  "source": "Revista DGT Octubre 2026",
+  "year": "2026",
+  "cross_checked": true,
+  "explanation": "Fuera de poblado, el conductor de un vehículo de dos ruedas debe dejar al menos 1,50 metros al adelantar a cualquier otro vehículo. Una separación menor es peligrosa por su poca estabilidad.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "q4cf70d5a79",
+  "q": "El conductor de una motocicleta que cuenta con estructura de autoprotección y cinturón de seguridad, ¿está obligado a utilizar casco?",
+  "options": [
+   "No, debiendo utilizar el cinturón de seguridad.",
+   "Sí, como en cualquier motocicleta.",
+   "Sí, el casco siempre es obligatorio para los conductores de motocicletas."
+  ],
+  "answer": 0,
+  "img": null,
+  "topic": 5,
+  "source": "Suplemento DGT nº240 · pregunta 46 (Motos)",
+  "year": "2017",
+  "cross_checked": false,
+  "explanation": "Es una excepción: la estructura protege al conductor si lleva el cinturón abrochado. En las motocicletas normales, el casco sí es obligatorio.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ },
+ {
+  "id": "qa8772f0545",
+  "q": "Cuando el casco no tiene pantalla de protección, ¿es conveniente ponerse unas gafas de seguridad?",
+  "options": [
+   "Sí, porque es obligatorio.",
+   "Sí, para proteger los ojos.",
+   "No."
+  ],
+  "answer": 1,
+  "img": null,
+  "topic": 5,
+  "source": "Suplemento DGT nº240 · pregunta 48 (Motos)",
+  "year": "2017",
+  "cross_checked": false,
+  "explanation": "Sin pantalla, el viento, el polvo o un insecto pueden entrar en los ojos y quitarte visión. Las gafas son una protección recomendable.",
+  "reason": "Other permit: aimed at motorcycle riders."
+ }
+]
