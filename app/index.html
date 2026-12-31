@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teórico B</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,6 +22,9 @@
     <button id="start" class="primary big">Empezar sesión</button>
     <p id="done-msg" class="center muted hidden">Hecho por hoy.</p>
     <button id="more-new" class="link wide"></button>
+    <p id="sync-box" class="center small hidden"><span id="sync-status" class="muted"></span><br>
+      <button id="sync-now" class="link">Iniciar sesión con Google</button>
+      <button id="start-offline" class="link hidden">Empezar sin sincronizar</button></p>
     <h2>Progreso</h2>
     <div id="chart"></div>
     <h2>Repasos de los próximos días</h2>
@@ -61,12 +65,13 @@
       <li>«Aprendida»: intervalo de 64 días o más. Sigue volviendo.</li>
     </ul>
     <h2>Copia del progreso</h2>
-    <p class="small muted">El progreso se guarda solo en este navegador.</p>
+    <p id="storage-help" class="small muted"></p>
     <button id="export">Exportar</button> <button id="import">Importar</button>
     <input id="import-file" type="file" accept=".json" class="hidden">
   </section>
 </main>
 <script src="data.js"></script>
+<script src="sync.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

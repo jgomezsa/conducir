@@ -66,6 +66,8 @@ function grade(q, result, seconds) {     // result: 'good' | 'unsure' | 'bad'
   if (result === 'good') { const p = pace(q, seconds); c.iv *= goodFactor(p) * fz; c.p = Math.round(p * 100) / 100; }
   if (result === 'bad') { c.iv = Math.max(MIN_IV, (c.iv / BAD_DIV) * fz); c.lapses++; }
   c.seen++;
+  c.last = Date.now();
+  delete c.again;
   c.due = t + Math.max(1, Math.round(c.iv));
 }
 
@@ -87,6 +89,7 @@ function renderHome() {
   $('more-new').classList.toggle('hidden', left === 0);
   renderChart();
   renderForecast();
+  renderGoogle();
   showView('home');
 }
 function renderChart() {
@@ -115,7 +118,10 @@ function renderForecast() {
 function startSession() {
   rollDay();
   const queue = [...dueCards(), ...unstarted().slice(0, newLeft()).map((q) => q.id)]
-    .map((id) => ({ id, practice: !!(state.cards[id] && state.cards[id].again) }));
+    .map((id) => {                       // only a repetition if its scheduled day has not come yet
+      const c = state.cards[id];
+      return { id, practice: !!(c && c.again && c.due > today()) };
+    });
   if (!queue.length) return renderHome();
   session = { queue, pos: 0, repeated: new Set(queue.filter((i) => i.practice).map((i) => i.id)) };
   showCard();
@@ -157,7 +163,7 @@ function answer(i) {
   const result = i !== q.answer ? 'bad' : unsure ? 'unsure' : 'good';
   if (!item.practice) grade(q, result, (Date.now() - session.t0) / 1000);
   const c = state.cards[q.id];
-  if (item.practice) delete c.again;
+  if (item.practice) { delete c.again; c.last = Date.now(); }
   else if (result !== 'good' && !session.repeated.has(q.id)) {      // once more at the end of the session
     session.repeated.add(q.id);
     session.queue.push({ id: q.id, practice: true });
@@ -180,11 +186,27 @@ function answer(i) {
 function nextCard() {
   if (!session || !session.answered) return;
   session.pos++;
-  if (session.pos >= session.queue.length) renderHome(); else showCard();
+  if (session.pos >= session.queue.length) { renderHome(); sync(); } else showCard();   // finished: save to Google
 }
 function toggleUnsure() {
   if (!session || session.answered) return;
   $('unsure').setAttribute('aria-pressed', String($('unsure').getAttribute('aria-pressed') !== 'true'));
+}
+
+// ---------- start and exit ----------
+// The first press after opening the page downloads the progress from Google before building the session.
+async function afterSync(then) {
+  if (googleReady() && !synced && !offline) {
+    await sync();
+    if (!synced) return renderHome();               // stay here: the error is shown
+  }
+  then();
+}
+function moreNew() { rollDay(); state.daily.more += state.settings.newPerDay || 10; save(); startSession(); }
+function exitToHome() {
+  const studying = !!session;
+  renderHome();
+  if (studying) sync();
 }
 
 // ---------- settings ----------
@@ -197,11 +219,12 @@ function renderSettings() {
   $('set-mix').checked = s.mix;
   $('n-off').textContent = QUESTIONS.filter((q) => q.official).length;
   $('n-extra').textContent = QUESTIONS.filter((q) => !q.official).length;
+  renderGoogle();
   showView('settings');
 }
-$('set-new').onchange = (e) => { state.settings.newPerDay = Math.min(200, Math.max(0, Math.round(Number(e.target.value) || 0))); save(); };
+$('set-new').onchange = (e) => { state.settings.newPerDay = Math.min(200, Math.max(0, Math.round(Number(e.target.value) || 0))); state.settingsAt = Date.now(); save(); };
 for (const [id, k] of [['set-off', 'official'], ['set-extra', 'extra'], ['set-mix', 'mix']])
-  $(id).onchange = (e) => { state.settings[k] = e.target.checked; save(); };
+  $(id).onchange = (e) => { state.settings[k] = e.target.checked; state.settingsAt = Date.now(); save(); };
 $('export').onclick = () => {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' }));
@@ -222,11 +245,13 @@ $('import-file').onchange = async (e) => {
 };
 
 // ---------- wiring ----------
-$('start').onclick = startSession;
-$('more-new').onclick = () => { rollDay(); state.daily.more += state.settings.newPerDay || 10; save(); startSession(); };
+$('start').onclick = () => afterSync(startSession);
+$('more-new').onclick = () => afterSync(moreNew);
+$('start-offline').onclick = () => { offline = true; startSession(); };
+$('sync-now').onclick = () => sync();
 $('unsure').onclick = toggleUnsure;
 $('next').onclick = nextCard;
-$('quit').onclick = $('nav-home').onclick = renderHome;
+$('quit').onclick = $('nav-home').onclick = exitToHome;
 $('nav-settings').onclick = renderSettings;
 document.addEventListener('keydown', (e) => {
   if (!session || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -235,3 +260,4 @@ document.addEventListener('keydown', (e) => {
   else if (session.answered && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); nextCard(); }
 });
 renderHome();
+if (googleReady()) loadGsi().catch(() => {});   // ready before the first press

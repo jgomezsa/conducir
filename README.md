@@ -1,6 +1,7 @@
 # Teórico B
 
-Estudio con repetición espaciada para el examen teórico del permiso B. Abre `app/index.html`.
+Estudio con repetición espaciada para el examen teórico del permiso B. Web: <https://jgomezsa.github.io/conducir/> (también vale abrir `app/index.html`, sin sincronización).
+Con una cuenta de Google, el progreso se guarda en una carpeta oculta de Drive que solo ve la app.
 
 - `app/`: la web (estática, sin servidor).
 - `data/`: preguntas y su origen ([data/README.md](data/README.md)).
