@@ -1,8 +1,8 @@
 'use strict';
-// Spaced repetition with a real interval per card, same rules as the "translate" study app.
-const GOOD_MIN = 1.5, GOOD_MAX = 2.5;   // growth for a right answer: slowest ... fastest
+// Spaced repetition with a real interval per card.
+const GOOD_MIN = 2, GOOD_MAX = 4;       // growth for a right answer: slowest ... fastest
 const FUZZ = 0.12;                      // random +-12% so cards spread over different days
-const BAD_DIV = 4, MIN_IV = 1;          // wrong: interval / 4, at least 1 day
+const MIN_IV = 1;                       // starting interval in days; a wrong answer goes back to it
 const LEARNED_DAYS = 64;
 const SPEED_DEFAULT = 1, SPEED_MIN_SAMPLES = 15;
 const KEY = 'teorico-b-v1';
@@ -64,7 +64,7 @@ function grade(q, result, seconds) {     // result: 'good' | 'unsure' | 'bad'
   if (!c) { c = state.cards[q.id] = { iv: MIN_IV, due: t, seen: 0, lapses: 0 }; state.daily.newDone++; }
   const fz = 1 + (Math.random() * 2 - 1) * FUZZ;
   if (result === 'good') { const p = pace(q, seconds); c.iv *= goodFactor(p) * fz; c.p = Math.round(p * 100) / 100; }
-  if (result === 'bad') { c.iv = Math.max(MIN_IV, (c.iv / BAD_DIV) * fz); c.lapses++; }
+  if (result === 'bad') { c.iv = MIN_IV; c.lapses++; }
   c.seen++;
   c.last = Date.now();
   delete c.again;

@@ -104,6 +104,12 @@ await b.click('#sync-now'); await sleep(500);
 s = await state(); d = await drive();
 ok(s.cards[ids[0]].iv === 50 && s.cards[ids[1]].iv === 33 && d['conducir-progreso.json'].cards[ids[1]].iv === 33, 'merge keeps the newest copy of each card');
 
+// a wrong answer sends a long card back to the start; a right one at least doubles it
+const sched = await b.js(`(()=>{const q=QUESTIONS[0],keep=JSON.stringify(state);const run=(r,sec)=>{state.cards[q.id]={iv:40,due:today(),seen:5,lapses:0};grade(q,r,sec);const c=state.cards[q.id];return [c.iv,c.due-today()]};const o={bad:run('bad',5),unsure:run('unsure',5),slow:run('good',600),fast:run('good',0.1)};state=JSON.parse(keep);return o})()`);
+ok(sched.bad[0] === 1 && sched.bad[1] === 1, 'wrong answer goes back to 1 day', String(sched.bad));
+ok(sched.unsure[0] === 40, 'unsure keeps the interval', String(sched.unsure));
+ok(sched.slow[0] >= 40 * 2 * 0.88 && sched.slow[0] <= 40 * 2 * 1.12 && sched.fast[0] >= 40 * 4 * 0.88, 'right answer multiplies by 2 to 4', `${sched.slow} ${sched.fast}`);
+
 // "+ more" button, quit in the middle
 await b.click('#more-new'); await sleep(200);
 ok(await visible('#study'), '+ more starts a session');
